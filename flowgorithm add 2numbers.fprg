@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="flowgorthm add 2numbers"/>
+        <attribute name="authors" value="JOHN ISAAC K"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-01-06 09:57:57 AM"/>
+        <attribute name="created" value="Sk9ITiBJU0FBQyBLO0xBUFRPUC1SQzVRQkpEQjsyMDI2LTAxLTA2OzA5OjQ5OjUwIEFNOzMxMzQ="/>
+        <attribute name="edited" value="Sk9ITiBJU0FBQyBLO0xBUFRPUC1SQzVRQkpEQjsyMDI2LTAxLTA2OzA5OjU3OjU3IEFNOzE7MzI0OA=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="num1" type="Integer" array="False" size=""/>
+            <declare name="num2" type="Integer" array="False" size=""/>
+            <assign variable="num1" expression="10"/>
+            <assign variable="num2" expression="10"/>
+            <output expression="num1+num2" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
